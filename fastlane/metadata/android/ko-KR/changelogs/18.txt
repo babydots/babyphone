@@ -1,0 +1,9 @@
+번역:
+* 중국어 간체 (@clonewith 님 감사합니다)
+* 인테르링구아(@softinterlingua 님 감사합니다)
+* 스페인어(@gallegonovato 님 감사합니다)
+
+기타:
+ * target SDK를 34로 올림.
+
+이 앱을 여러분의 언어로 보고 싶으신가요? Weblate에 가입하셔서 번역에 기여해 주세요.
