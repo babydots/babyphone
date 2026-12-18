@@ -1,0 +1,10 @@
+Szeret a kicsid a családtagokkal és a barátokkal telefonálni? Elszomorodik, amikor senki sem ér rá beszélgetni vele?
+
+Telepítsd ezt a játéktelefon-alkalmazást, hogy hallgathasson egy másik kisgyereket a vonal túlsó végén, aki vissza is gagyog neki.
+
+Még a fejlesztés korai szakaszában jár. Néhány ötlet a jövőbeli fejlesztésekhez:
+* Saját hanganyag rögzítése, hogy a kicsik a valódi családjuk szeretteit hallhassák.
+* A mikrofon interaktív figyelése, és visszagagyogás csak csendes időszakban.
+* Interakció a telefon más gombjaival, például a tárcsázóval, a némítógombbal stb.
+
+Kérjük, támogasd a további fejlesztést a GitHub Sponsorson vagy a Liberapayen.

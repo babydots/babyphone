@@ -1,0 +1,9 @@
+* Egyszerűsített kínai (köszönet @clonewith felhasználónak)
+* Interlingva (köszönet @softinterlingua felhasználónak)
+* Spanyol (köszönet @gallegonovato felhasználónak)
+
+Egyéb:
+
+* A target SDK verziója 34-re emelve.
+
+Szeretnéd, ha ez az alkalmazás a saját nyelveden is elérhető lenne? Csatlakozz hozzánk a Weblate-en, és segíts a fordításban.
