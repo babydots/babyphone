@@ -1,3 +1,34 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <string name="app_name">Baba Telefon</string>
+    <string name="settings">Beállítások</string>
+    <string name="whats_new">Hírek</string>
+    <string name="whats_new__title">Hírek</string>
+    <string name="whats_new__continue">Folytatás</string>
+    <string name="theme_light">Fény</string>
+    <string name="theme_dark">Sötét</string>
+    <string name="theme_colours">Szivárvány</string>
+    <string name="default_contact__baby">Baba</string>
+    <string name="default_contact__dad">Apa</string>
+    <string name="default_contact__mum">Anya</string>
+    <string name="btn__add_contact">Felvétel</string>
+    <string name="btn__record_sound">Felvétel</string>
+    <string name="btn__stop_recording_sound">Felvétel Leállítása</string>
+    <string name="btn__play_sound">Hang lejátszása</string>
+    <string name="btn__lock">Zárolás</string>
+    <string name="btn__delete">Eltávolítás</string>
+    <string name="btn__cancel">Megszakítás</string>
+    <string name="settings__category_display">Kijelző</string>
+    <string name="settings__theme">Téma</string>
+    <string name="settings__category_phone">Telefon</string>
+    <string name="settings__contact">Kapcsolatok</string>
+    <string name="settings__at_least_one_contact_requried">Legalább 1 kapcsolat szükséges.</string>
+    <string name="edit_contact__unable_to_open_camera_app">Nem sikerült megnyitni a kamerát</string>
+    <string name="edit_contact__confirm_delete_title">Törlés megerősítése</string>
+    <string name="edit_contact__confirm_delete_message">Eltávolítod ezt a névjegyet a képével és a felvételeivel együtt?</string>
+    <string name="edit_contact__confirm_delete_recording_message">Eltávolítod ezt a felvételt?</string>
+    <string name="edit_contact__name">Név</string>
+    <string name="edit_contact__suggestions">Tippek: Helyezd az arcodat középre a fotón. Rögzíts olyan hangokat, amelyekkel általában a babádnak reagálsz.</string>
+    <string name="contact_list__description">Távolítsd el az alapértelmezetteket, és add hozzá rokonokat és barátokat névjegyként.</string>
+    <string name="contact_list__default_contact">Alapértelmezett</string>
 </resources>
